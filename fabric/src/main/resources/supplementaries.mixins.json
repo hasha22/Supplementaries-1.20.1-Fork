@@ -1,0 +1,34 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mehvahdjukaar.supplementaries.mixins.fabric",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "net.mehvahdjukaar.supplementaries.mixins.MixinPlugin",
+  "client": [
+    "CompatIFMapAtlasTextureMixin",
+    "CompatIFMapTextureMixin2",
+    "GuiMixin",
+    "ItemInHandRendererMixin",
+    "LevelRendererMixin",
+    "MinecraftInputMixin",
+    "MouseScrollMixin",
+    "SkullBlockRendererMixin"
+  ],
+  "mixins": [
+    "BiomeAccessor",
+    "BowMixin",
+    "BushBlockMixin",
+    "CompatFarmersDelightTomatoMixin",
+    "CompatSodiumFluidRendererMixin",
+    "CropBlockMixin",
+    "CrossbowMixin",
+    "DumbFabricShapedRecipeMixin",
+    "FireBlockAccessor",
+    "MobBucketItemAccessor",
+    "PlayerProjectileMixin",
+    "RedstoneWireBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

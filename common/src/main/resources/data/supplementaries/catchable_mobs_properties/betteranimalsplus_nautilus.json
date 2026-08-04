@@ -1,0 +1,9 @@
+{
+  "force_fluid": "minecraft:water",
+  "fish_index": 36,
+  "height_increment": 0.0,
+  "owners": [
+    "betteranimalsplus:nautilus"
+  ],
+  "width_increment": 0.125
+}

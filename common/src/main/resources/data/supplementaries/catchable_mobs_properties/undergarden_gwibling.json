@@ -1,0 +1,9 @@
+{
+  "force_fluid": "minecraft:water",
+  "fish_index": 32,
+  "height_increment": 0.0,
+  "owners": [
+    "undergarden:gwibling"
+  ],
+  "width_increment": 0.125
+}

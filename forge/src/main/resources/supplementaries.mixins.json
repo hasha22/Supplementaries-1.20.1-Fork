@@ -1,0 +1,42 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.mehvahdjukaar.supplementaries.mixins.forge",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "net.mehvahdjukaar.supplementaries.mixins.MixinPlugin",
+  "client": [
+    "BlockEntityRendererDispatcherMixin",
+    "ChatMixin",
+    "CompatEmbFluidRendererMixin",
+    "CompatIFMapAtlasTextureMixin",
+    "CompatIFMapTextureMixin2",
+    "LevelRendererMixin"
+  ],
+  "mixins": [
+    "ChunkHolderMixin",
+    "CompatFarmersDelightTomatoMixin",
+    "FireBlockAccessor",
+    "FriendlyByteBufMixin",
+    "LivingEntityMixin",
+    "MobBucketItemAccessor",
+    "PlayerProjectileMixin",
+    "TreasureMapForEmeraldsMixin",
+    "self.SelfDispenserMinecraftMixin",
+    "self.SelfFlammableFluidBlockMixin",
+    "self.SelfFrameMixin",
+    "self.SelfGunpowderMixin",
+    "self.SelfLumiseneFluidMixin",
+    "self.SelfLunchBoxItemMixin",
+    "self.SelfOpenableContainerMixin",
+    "self.SelfPlanterMixin",
+    "self.SelfQuiverItemMixin",
+    "self.SelfSafeMixin",
+    "self.SelfSlingshotMixin",
+    "self.SelfSoapItemMixin",
+    "self.SelfSpeakerBlockTileMixin",
+    "self.SelfWrenchMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

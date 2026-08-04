@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    {"id":"supplementaries:altimeter","required":true},
+    {"id":"spelunkery:depth_gauge","required":false},
+    {"id":"caverns_and_chasms:depth_gauge","required":false}
+  ]
+}
